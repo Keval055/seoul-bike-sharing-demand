@@ -13,8 +13,8 @@ Number of Features : 13
 
 Key Features of the Dataset:
 •	Date : year-month-day
-•	 Rented Bike count - Count   of bikes rented at each hour
-•	 Hour - Hour of he day 
+•	Rented Bike count - Count   of bikes rented at each hour
+•	Hour - Hour of he day 
 •	Temperature-Temperature in Celsius 
 •	Humidity - % 
 •	Windspeed - m/s 
